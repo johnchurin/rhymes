@@ -1,24 +1,25 @@
-## Rhyming Game File Generate
-Generate a JSON file usable for a rhyming game. The game itself is in the sodacan repository.
+## Rhyming Game File Generator
+Generate a JSON file (name is rhyme_words.json) usable for a rhyming game. The game itself is in the sodacan repository
+and uses this json file.
 ### Audience
 Designed for seniors to play in a group setting.
 ### Objective
 The general idea is for the application to present a random "seed" word that has at least 10 rhyming words
 and then let the players guess the words rhyming with the seed word.
 
-### Play
-A Next Word button begins play. The application selects a random seed word. Each rhyming word in the group is displayed with 
+### Game Play
+A `Next Word` button begins play. The application selects a random seed word. Each rhyming word in the group is displayed with 
 underscores instead of the letters of the word.
 
-A Guess field and Guess button allow the player to type in a guess. If the guessed word rhymes with the seed word, 
+A Guess field and `Guess` button allow the player to type in a guess. If the guessed word rhymes with the seed word, 
 that word is then revealed in the word list. If not, the guessed word is added to a list of misses at the bottom
 of the page.
 
-A Hint button is also provided which will reveal one letter of the first rhyming word not yet 
+A `Hint` button is also provided which will reveal one letter of the first rhyming word not yet 
 revealed. Subsequent presses will reveal more letters until that word is complete. The application 
 will then begin revealing letters of the next unrevealed rhyming word for each press of the hint button.
 
-A Reveal button will reveal all rhyming words not already revealed.
+A `Reveal All` button will reveal all rhyming words not already revealed.
 
 ### JSON file format
 ```
@@ -48,7 +49,7 @@ This program further filters this file by
 excluding words with less than two perfect rhyming words and words that rhyme with more than 100
 other words. This yields a list of the seed words that will be used to create the output json file.
 
-Each "seed word" in the second file is then used to find all words that word.
+Each "seed word" in the second file is then used to find all rhyming words for that seed word.
 
 ### Game Layout
 
